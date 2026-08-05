@@ -21,7 +21,14 @@
         <nav class="navbar container">
             <a href="#inicio" class="logo">JGM<span>.</span></a>
 
-            <ul class="nav-links">
+            <!-- Botón hamburguesa -->
+            <button class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#sobre-mi">Sobre mí</a></li>
                 <li><a href="#experiencia">Experiencia</a></li>
@@ -133,17 +140,11 @@
 
                     <article class="about-text">
                         <p>
-                            Recientemente he finalizado un Máster en Ciberseguridad & IA, lo cual me 
-                            apasiona y busco aplicar mis conocimientos en áreas como el análisis de 
-                            vulnerabilidades, administración de sistemas y seguridad en redes y infraestructuras.
-                        </p>
-
-                        <p>
                             Me considero una persona responsable, resolutiva y con facilidad para adaptarme a nuevos 
                             entornos tecnológicos. Disfruto trabajando tanto de forma autónoma como en equipo, afrontando 
                             nuevos retos con una actitud proactiva y orientada al aprendizaje continuo.
 
-                            Actualmente desarrollo mi carrera profesional en el ámbito IT de dispositivos bancarios y estoy 
+                            <br><br>Actualmente desarrollo mi carrera profesional en el ámbito IT de dispositivos bancarios y estoy 
                             orientando mi trayectoria hacia la ciberseguridad. Tengo especial interés en la administración 
                             de sistemas, el análisis de vulnerabilidades, la respuesta ante incidentes y la seguridad ofensiva.
                         </p>
@@ -374,7 +375,8 @@
                             <span>Burp Suite</span>
                             <span>Metasploit</span>
                             <span>OSINT</span>
-                            <span>Pentesting</span>
+                            <span>OWASP Top 10</span>
+                            <span>Pentesting Web y Redes</span>
                             <span>Análisis de vulnerabilidades</span>
                         </div>
                     </div>
@@ -387,8 +389,8 @@
 
                         <div class="tags">
                             <span>Windows</span>
-                            <span>Linux</span>
                             <span>Active Directory</span>
+                            <span>Linux</span>
                             <span>VMware</span>
                             <span>VirtualBox</span>
                             <span>Soporte IT</span>
@@ -448,10 +450,11 @@
                                 <span>HTML</span>
                                 <span>CSS</span>
                                 <span>Responsive</span>
+                                <span>JavaScript</span>
                             </div>
 
                             <div class="project-links">
-                                <a href="#">
+                                <a onclick="window.open('https://github.com/Javito27/proyectos')">
                                     <i class="fa-brands fa-github"></i>
                                     Ver proyecto
                                 </a>
@@ -487,7 +490,7 @@
                             </div>
 
                             <div class="project-links">
-                                <a href="#">
+                                <a onclick="window.open('https://github.com/Javito27/proyectos')">
                                     <i class="fa-brands fa-github"></i>
                                     Ver proyecto
                                 </a>
@@ -503,7 +506,7 @@
                         </div>
 
                         <div class="project-content">
-                            <span class="project-type">OSINT</span>
+                            <span class="project-type">Ciberseguridad</span>
 
                             <h3>Portal de Recursos y Herramientas Ciberseguridad</h3>
 
@@ -519,7 +522,7 @@
                             </div>
 
                             <div class="project-links">
-                                <a href="#">
+                                <a onclick="window.open('https://github.com/Javito27/proyectos')">
                                     <i class="fa-brands fa-github"></i>
                                     Ver proyecto
                                 </a>
@@ -556,6 +559,9 @@
         </section>
 
     </main>
+
+    <!-- Script -->
+    <script src="js/script.js"></script>
 
     <footer class="footer">
         <div class="container">
